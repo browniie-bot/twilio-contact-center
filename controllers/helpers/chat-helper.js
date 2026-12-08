@@ -20,7 +20,7 @@ module.exports.createAccessToken = (identity, endpointId) => {
 			process.env.TWILIO_ACCOUNT_SID,
 			process.env.TWILIO_API_KEY_SID,
 			process.env.TWILIO_API_KEY_SECRET,
-			{ ttl: 3600 })
+			{ ttl: 3600, identity: identity })
 	
 		/* grant the access token Twilio Programmable Chat capabilities */
 		const chatGrant = new ChatGrant({
