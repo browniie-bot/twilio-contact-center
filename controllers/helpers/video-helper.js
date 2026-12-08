@@ -9,7 +9,7 @@ module.exports.createAccessToken = (identity, roomName) => {
 		process.env.TWILIO_ACCOUNT_SID,
 		process.env.TWILIO_API_KEY_SID,
 		process.env.TWILIO_API_KEY_SECRET,
-		{ ttl: 3600 }
+		{ ttl: 3600, identity: identity }
 	)
 
 	/* grant the access token Twilio Programmable Video capabilities and access to the video room */
