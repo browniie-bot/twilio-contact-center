@@ -59,6 +59,10 @@ module.exports.forward = function (req, res) {
 			res.send(twiml.toString())
 
 		})
+		.catch(error => {
+			/* the SDK's promises now reject natively; keep the request unanswered instead of crashing the process */
+			console.error(error)
+		})
 
 }
 
