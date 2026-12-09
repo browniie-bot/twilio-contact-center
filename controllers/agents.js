@@ -36,7 +36,7 @@ const createAccessToken = (applicationSid, friendlyName, endpointId) => {
 		process.env.TWILIO_ACCOUNT_SID,
 		process.env.TWILIO_API_KEY_SID,
 		process.env.TWILIO_API_KEY_SECRET,
-		{ ttl: lifetime }
+		{ ttl: lifetime, identity: friendlyName }
 	)
 
 	accessToken.identity = friendlyName
